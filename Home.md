@@ -10,3 +10,4 @@ java -jar violet-0.16b.jar
 
 ###Features
 >Support undo for sequence, and class diagrams
+>Support redo/cut/copy for sequence, and class diagrams
