@@ -9,5 +9,6 @@ Violet runs on any platform that has a Java Runtime Environment. If you don't ha
 java -jar violet-0.16b.jar
 
 ###Features
->Support undo for sequence, and class diagrams
+>Support undo for sequence, and class diagrams  
+
 >Support redo/cut/copy for sequence, and class diagrams
