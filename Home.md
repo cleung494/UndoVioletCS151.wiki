@@ -7,3 +7,5 @@ Violet runs on any platform that has a Java Runtime Environment. If you don't ha
 
 ###Open a command shell and run
 java -jar violet-0.16b.jar
+
+###Features
